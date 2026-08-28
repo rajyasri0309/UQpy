@@ -1,4 +1,5 @@
 """distributions module."""
+
 from UQpy.distributions.collection.Beta import Beta
 from UQpy.distributions.collection.Binomial import Binomial
 from UQpy.distributions.collection.Cauchy import Cauchy
@@ -22,3 +23,5 @@ from UQpy.distributions.collection.TruncatedNormal import TruncatedNormal
 from UQpy.distributions.collection.Uniform import Uniform
 from UQpy.distributions.collection.JointIndependent import JointIndependent
 from UQpy.distributions.collection.JointCopula import JointCopula
+from UQpy.distributions.collection.Triangle
+import Triangle
